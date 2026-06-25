@@ -2,7 +2,6 @@
 
 An AI-powered cardiovascular risk assessment web app. Users enter their health data to receive an instant heart disease risk prediction, personalized diet/exercise recommendations, and nearby cardiologist search.
 
-Original design: [Figma](https://www.figma.com/design/hlEmzp025hjfah8Pp4xABh/CardioPredict-Healthcare-Website)
 
 ## Tech Stack
 
